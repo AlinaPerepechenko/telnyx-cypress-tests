@@ -23,3 +23,15 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+Cypress.Commands.add('openHomePage', () => {
+  cy.visit('/')
+})
+
+Cypress.Commands.add('acceptCookies', () => {
+  cy.get('#onetrust-accept-btn-handler', { timeout: 10000 })
+    .should('be.visible')
+    .click()
+
+  cy.wait(500)
+})

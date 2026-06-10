@@ -1,9 +1,13 @@
 const { defineConfig } = require("cypress");
 
 
+const { defineConfig } = require('cypress')
+
 module.exports = defineConfig({
+  viewportWidth: 1440,
+  viewportHeight: 900,
+
   e2e: {
-    chromeWebSecurity: false, // ✅ дозволяє працювати з iframe
-    setupNodeEvents(on, config) {}
+    baseUrl: 'https://telnyx.com'
   }
 })
