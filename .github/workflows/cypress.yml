@@ -16,7 +16,7 @@ jobs:
         run: npm install
 
       - name: Run Cypress tests
-        run: npx cypress run --browser chrome
+        run: npx cypress run --browser chrome --record
         env:
         
           CYPRESS_RECORD_KEY: ${{ secrets.CYPRESS_RECORD_KEY }}
