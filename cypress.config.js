@@ -1,7 +1,7 @@
 const { defineConfig } = require('cypress')
 
 module.exports = defineConfig({
-  projectId: "3ee01cfa", 
+  projectId: "t5rjum", 
   viewportWidth: 1440,
   viewportHeight: 900,
   e2e: {
